@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://github.com/UniflexAI/tinynav/issues/292",
+    "title": "[Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?",
+    "repo": "UniflexAI/tinynav",
+    "service": "Model Ready",
+    "topic": "Jetson",
+    "amount_unverified": 200,
+    "updated_at": "2026-12-26T11:12:53Z",
+    "score": 9
+  },
+  {
     "url": "https://github.com/nick-transition/fitapp/issues/242",
     "title": "[Bounty Proposal] Match composed and decomposed Hangul in coach exercise history",
     "repo": "nick-transition/fitapp",
@@ -17,6 +27,6 @@
     "topic": "NFC",
     "amount_unverified": 300,
     "updated_at": "2026-12-13T19:37:23Z",
-    "score": 9
+    "score": 7
   }
 ]
