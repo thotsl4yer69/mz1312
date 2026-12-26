@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://github.com/UniflexAI/tinynav/issues/294",
+    "title": "INT8 bounty scope: Jetson evaluation and acceptance criteria",
+    "repo": "UniflexAI/tinynav",
+    "service": "Model Ready",
+    "topic": "Jetson",
+    "amount_unverified": 200,
+    "updated_at": "2026-12-26T11:21:22Z",
+    "score": 9
+  },
+  {
     "url": "https://github.com/UniflexAI/tinynav/issues/292",
     "title": "[Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?",
     "repo": "UniflexAI/tinynav",
